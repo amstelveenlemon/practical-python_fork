@@ -10,5 +10,5 @@
 height=100
 for i in range(0,10):
  height=height*(3/5)
- print(height) 
+ print(round(height,4)) 
 
